@@ -1,0 +1,19 @@
+name: Publish AutoHotkeys v1.0.1
+on:
+  push:
+    branches: [publish-autohotkeys-v1.0.1]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo 'f1604086cb1e621f6b0606814340588445d3e2fc7d48bf60894a56ff5844b650  AutoHotkeys-v1.0.1.zip' | sha256sum -c -
+          gh release create v1.0.1 AutoHotkeys-v1.0.1.zip --target 9fb3bc9fc8f6c682f64b465a431789fa746df0b5 --title 'AutoHotkeys v1.0.1 - SPT 4.1.6' --notes-file release-notes.md --latest
