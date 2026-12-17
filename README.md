@@ -7,7 +7,7 @@ Automatically binds consumables once at raid start. No in-raid rebinding.
 | Key | Default |
 |---|---|
 | 4 | M67 |
-| 5 | RDG-2B |
+| 5 | F-1 RD |
 | 6 | Vaseline |
 | 7 | AFAK |
 | 8 | CALOK-B |

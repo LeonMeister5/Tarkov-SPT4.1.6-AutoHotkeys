@@ -21,7 +21,7 @@ public sealed class AutoHotkeysPlugin : BaseUnityPlugin
         instance = this;
         enabled = Config.Bind("General", "Enabled", true, "Bind once at raid start; no in-raid rebinding.");
         Add(EBoundItem.Item4, "4", "58d3db5386f77426186285a0", "M67");
-        Add(EBoundItem.Item5, "5", "5a2a57cfc4a2826c6e06d44a", "RDG-2B");
+        Add(EBoundItem.Item5, "5", "67b49e7335dec48e3e05e057", "F-1 RD");
         Add(EBoundItem.Item6, "6", "5755383e24597772cb798966", "Vaseline");
         Add(EBoundItem.Item7, "7", "60098ad7c2240c0fe85c570a", "AFAK");
         Add(EBoundItem.Item8, "8", "5e8488fa988a8701445df1e4", "CALOK-B");
